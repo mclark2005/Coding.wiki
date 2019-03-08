@@ -10,7 +10,6 @@ Need to get coding to work  and send email alert or auto share file it creates
 function createAndSendDocument() {
   // Create a new Google Slides named 'Insert art here'
   var slides= SlidesApp.create('Insert art here');
-  // share Goggle Slides named Insert art here with mc176232@mypacyber.org
 
   // Get the URL of the document.
   var url = slides.getUrl();
